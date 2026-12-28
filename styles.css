@@ -185,18 +185,19 @@ transition: width 300ms ease;
   padding: 32px 0;
 }
 
-.bn__menu--close {
+.btn__menu--close {
   position: absolute;
   right: 20px;
   top: 10px;
   padding: 8px;
-  color: white:
+  color: white;
 }
 
 .menu__link {
   position: relative;
   font-size: 40px;
-  color: white;
+  color: white; 
+}
 
   .menu__link::after {
   content: "";
@@ -479,7 +480,7 @@ text-decoration: none;
 
 MEDIA QUERIES
 
-*/
+/*
 
 */
 
@@ -487,12 +488,13 @@ RESPONSIVENESS TABLETS
 
 */
 
-@media(max-width: 768px){
+@media (max-width: 768px){
   h1 {
     font-size: 40px;
    }
    h2 {
     font-size: 26px;
+   }
     button {
       font-size: 18px;
     }
@@ -503,9 +505,8 @@ RESPONSIVENESS TABLETS
       width: 50%;
     }
    }
-}
 
-*/
+/*
 
 RESPONSIVENESS PHONES
 
