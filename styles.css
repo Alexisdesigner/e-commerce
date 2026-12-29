@@ -284,7 +284,7 @@ HIGHLIGHTS
 
 #highlights:after {
   bottom: 1px;
-  transform: translateY(-100%) rotate(180deg);
+  transform: translateY(100%) rotate(180deg);
 }
 
 .highlight__wrapper {
