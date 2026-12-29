@@ -481,6 +481,10 @@ text-decoration: none;
 MEDIA QUERIES
 
 */
+#highlights .section__title {
+  position: relative;
+  z-index: 1;
+}
 
 /*
 
